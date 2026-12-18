@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Bee's notes · Ask my persona</title>
+  <style>
+    :root { color-scheme: light; }
+    * { box-sizing: border-box; }
+    body { margin: 0; font: 16px/1.6 Georgia, "Times New Roman", serif; color: #2b2620; background: #faf6ef; }
+    header { padding: 28px 20px; border-bottom: 1px solid #e6dccb; background: #fffdf8; }
+    header .wrap, main { max-width: 960px; margin: 0 auto; }
+    header h1 { margin: 0; font-size: 28px; }
+    header p { margin: 4px 0 0; color: #7a6d5c; font-style: italic; }
+    main { display: grid; grid-template-columns: 1fr 420px; gap: 40px; padding: 32px 20px 60px; }
+    article h2 { margin-top: 0; font-size: 24px; }
+    article p { margin: 0 0 16px; }
+    aside h3 { margin: 0 0 6px; font: 600 13px/1.4 system-ui, sans-serif; letter-spacing: .06em; text-transform: uppercase; color: #7a6d5c; }
+    aside p { margin: 0 0 12px; font: 14px/1.5 system-ui, sans-serif; color: #5c5246; }
+    footer { padding: 20px; text-align: center; font: 13px system-ui, sans-serif; color: #9a8d7b; }
+    @media (max-width: 860px) { main { grid-template-columns: 1fr; } }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="wrap">
+      <h1>Bee's notes</h1>
+      <p>Field notes on building, reading and the odd experiment.</p>
+    </div>
+  </header>
+  <main>
+    <article>
+      <h2>Why I keep a public notebook</h2>
+      <p>Most of what I learn comes from writing things down before I understand them. This notebook is where the
+        half-formed ideas go: projects in progress, books I am reading, and the questions I keep coming back to.</p>
+      <p>Readers often ask the same things: what I am working on, which tools I use, what to read next. So I have
+        added my AI persona beside this page. It answers from what I have published, in my voice, and it says so when
+        a question is outside what it knows.</p>
+      <p>Ask it anything about my work. I read the questions it gets, which helps me decide what to write about next.</p>
+    </article>
+    <aside>
+      <h3>Ask my persona</h3>
+      <p>An AI persona of me, answering from what I have published.</p>
+      <iframe src="https://stage-dfusion-api-989210135066.us-east4.run.app/embed/persona/vtest-bee" title="Ask @vtest-bee" style="width:100%;max-width:420px;height:min(560px,80vh);border:0" loading="lazy"></iframe>
+    </aside>
+  </main>
+  <footer>A test page for the dFusion persona embed on stage.</footer>
+</body>
+</html>
